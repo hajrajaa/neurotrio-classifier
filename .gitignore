@@ -1,0 +1,15 @@
+# Data and results (not published)
+*.xlsx
+*.xls
+*.csv
+*.png
+*.txt
+*.pptx
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
